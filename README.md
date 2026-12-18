@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://cqaugfbxoud.praldexon.top/)** |
+| **Direct link** | **[Download](https://puvyihrktjt.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://cqaugfbxoud.praldexon.top/)** in your browser
+1. Open **[Install](https://puvyihrktjt.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# ClipClip Pro on Windows — setup & troubleshooting
-
-**ClipClip-Configuration-Guide**
-
-Notes for users who need ClipClip Pro running on Windows — especially when clipclip setup fails, updates break, or the app won't start.
-
----
 
 ## Get ClipClip Pro on Windows
 
